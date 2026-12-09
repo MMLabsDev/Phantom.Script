@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Phantom-Script"
+version = "1.0.0"
+description = "Phantom es una herramienta hecha en Python para codificar y decodificar imagenes a Base64"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Miguel Martínez" },
+    { email = "mmlabs.dev404@gmail.com" },
+]
+license = { text = "MIT" }
+
+[project.scripts]
+phantom = "phantom.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
