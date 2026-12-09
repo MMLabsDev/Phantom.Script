@@ -20,11 +20,45 @@ Vista previa:
 - 🔤 **ASCII**: codifica y decodifica imagenes de formato .png (`de momento`)
 - 📄 **TXT**: Devuelve la codificación como un archivo .txt con nombre personalizado.
 
+## 🚀 Arrancando:
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/MMLabsDev/Phantom.Script
+```
+
+### 2. Enter the project
+
+```bash
+cd Phantom.Script
+```
+
+### 3. Enter the main file
+```bash
+cd phantom
+```
+
+### 4. Install it in editable mode
+
+```bash
+pip install -e .
+```
+
+### 5. And for run Phantom...
+
+```bash
+phantom
+```
+
+Y eso es todo
+
+Bienvenido a Phantom.Script
+
 ## 📚​ Por qué lo hice? 
 
-- Me interesa aprender a codificar y decodificar datos, así como entender su mecanismo. 
+- Me interesa aprender a codificar y decodificar datos, así como entender su mecanismo.
 
 - Quiero contribuir a la comodidad de los trabajos de ciberseguridad qué llevan tareas repetitivas creando un programa que abarque todas mis herramientas creadas.
 
 - Para que principiantes de esta área puedan inspeccionar mi código y ver lo que se puede construir con programación. 
-
