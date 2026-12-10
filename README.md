@@ -30,7 +30,7 @@ phantom-script/
 ├── src/
 │   └── phantom/
 │       ├── __init__.py
-│       ├── __main__.py      # permite ejecutar: python -m phantom
+│       ├── __main__.py
 │       ├── app.py           # bucle principal
 │       ├── core/
 │       │   ├── __init__.py
