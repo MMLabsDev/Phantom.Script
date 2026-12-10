@@ -1,4 +1,4 @@
-# Phantom.Script
+# Phantom.Script v.1.0
 
 <img width="1792" height="592" alt="Phantom.Script" src="https://github.com/user-attachments/assets/86f8b312-413b-4ae7-9a32-266ec0b8ed7b" />
 
@@ -17,7 +17,7 @@ Vista previa:
 
 ## ⚡ Características
 
-- 🔤 **ASCII**: codifica y decodifica imagenes de formato .png (`de momento`)
+- 🔤 **ASCII**: codifica y decodifica imágenes de cualquier formato.
 - 📄 **TXT**: Devuelve la codificación como un archivo .txt con nombre personalizado.
 
 ## 🚀 Arrancando:
@@ -36,7 +36,7 @@ cd Phantom.Script
 
 ### 3. Enter the main file
 ```bash
-cd phantom
+cd Phantom_Script
 ```
 
 ### 4. Install it in editable mode
@@ -54,6 +54,10 @@ phantom
 Y eso es todo
 
 Bienvenido a Phantom.Script
+
+Ahora lo puedes usar solo escribiendo `phantom desde terminal`
+
+### _(*Nota*: Las imagenes se guardan en la carpeta C:\Users\Usuario)_
 
 ## 📚​ Por qué lo hice? 
 
