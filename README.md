@@ -20,6 +20,33 @@ Vista previa:
 - 🔤 **ASCII**: codifica y decodifica imágenes de cualquier formato.
 - 📄 **TXT**: Devuelve la codificación como un archivo .txt con nombre personalizado.
 
+## 🏗️ Estructura del proyecto
+
+```
+phantom-script/
+├── README.md
+├── pyproject.toml
+├── .gitignore
+├── src/
+│   └── phantom/
+│       ├── __init__.py
+│       ├── __main__.py      # permite ejecutar: python -m phantom
+│       ├── app.py           # bucle principal
+│       ├── core/
+│       │   ├── __init__.py
+│       │   └── converter.py # lógica de conversión
+│       └── ui/
+│           ├── __init__.py
+│           ├── colors.py    # constantes de color
+│           ├── screens.py   # banner, menú, ayuda
+│           ├── handlers.py  # las funciones opcion_...
+│           └── help/
+│               ├── es.txt
+│               └── en.txt
+└── tests/
+    └── test_converter.py
+```
+
 ## 🚀 Arrancando:
 
 ### 1. Clone the repository
