@@ -55,7 +55,7 @@ Y eso es todo
 
 Bienvenido a Phantom.Script
 
-Ahora lo puedes usar solo escribiendo `phantom desde terminal`
+Ahora lo puedes usar solo escribiendo `phantom` desde terminal
 
 ### _(*Nota*: Las imagenes se guardan en la carpeta C:\Users\Usuario)_
 
