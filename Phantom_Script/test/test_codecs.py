@@ -22,3 +22,5 @@ def test_base64_a_imagen():
     f.write(datos_binarios)
 
   assert test_imagen_a_base64(ruta_imagen) == output_esperado
+
+# Estoy atascado aquí, pero trabajaré en ello :)
